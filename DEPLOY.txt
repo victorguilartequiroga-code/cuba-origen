@@ -1,0 +1,16 @@
+PUBLICAR CUBA ORIGEN — PROTOTIPO ONLINE
+
+Requisitos: ordenador, Node.js LTS y cuenta de Cloudflare.
+
+1) Descomprime el ZIP.
+2) Abre una terminal dentro de cuba-origen-cloudflare.
+3) Ejecuta: npm install
+4) Ejecuta: npx wrangler login
+5) Ejecuta: npm run dev
+6) Prueba el juego localmente.
+7) Ejecuta: npm run deploy
+8) Abre la URL workers.dev que muestre Wrangler.
+9) Comprueba /health y prueba con dos navegadores.
+
+IMPORTANTE:
+Este paquete sigue siendo un prototipo online. Tiene presencia y guardado básicos, pero no tiene cuentas seguras ni economía validada por servidor. El chat mundial está desactivado. No lo presentes como versión pública definitiva ni lo uses con dinero real.
